@@ -22,3 +22,5 @@ Designed a mobile restaurant menu interface focusing on clear food presentation,
 ## ✨ About the Internship
 
 *This internship helped me strengthen my understanding of UI/UX design fundamentals by working on real-world inspired design tasks and improving my design thinking and visual skills.*
+
+(Minor update for Pull Shark badge.)
